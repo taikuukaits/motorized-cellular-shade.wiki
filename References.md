@@ -1,7 +1,4 @@
-I think I want to treat this device as a stepper, the difference is that my 'steps' are measured by an optical encoder. So my steps increase only when the optical encoder changes. I am pretty sure I am still just a stepper.
-
-References
-
+Most likely helpful
 * ESPHome stepper implementation: https://github.com/esphome/esphome/blob/dev/esphome/components/stepper/stepper.cpp
 * ESPHome Custom Cover: https://esphome.io/components/cover/custom.html
 * A custom component: https://github.com/geoffdavis/esphome-mitsubishiheatpump
@@ -11,7 +8,7 @@ References
 * An implementation of a roller: https://www.reddit.com/r/homeassistant/comments/lw68lu/i_remade_the_hook_ups_motorized_blinds_with/
 * Template cover: https://esphome.io/cookbook/endstop-cover.html
 
-Possibly helpful
+Still probably helpful
 * Garage door: https://community.home-assistant.io/t/state-aware-garage-door/330620
 * Encoder design: http://thedenneys.org/pub/robot/encoders/
 * An irrigation controller: https://brianhanifin.com/posts/diy-irrigation-controller-esphome-home-assistant/
