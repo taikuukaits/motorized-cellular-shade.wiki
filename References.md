@@ -1,4 +1,5 @@
-Most likely helpful
+
+Some interesting ESPHome resources:
 * ESPHome stepper implementation: https://github.com/esphome/esphome/blob/dev/esphome/components/stepper/stepper.cpp
 * ESPHome Custom Cover: https://esphome.io/components/cover/custom.html
 * A custom component: https://github.com/geoffdavis/esphome-mitsubishiheatpump
@@ -7,8 +8,6 @@ Most likely helpful
 * An example motorized roller: https://github.com/RoadkillUK/Motor-on-a-Roller-Blind-for-ESPHOME/blob/master/.common_blind.yaml
 * An implementation of a roller: https://www.reddit.com/r/homeassistant/comments/lw68lu/i_remade_the_hook_ups_motorized_blinds_with/
 * Template cover: https://esphome.io/cookbook/endstop-cover.html
-
-Still probably helpful
 * Garage door: https://community.home-assistant.io/t/state-aware-garage-door/330620
 * Encoder design: http://thedenneys.org/pub/robot/encoders/
 * An irrigation controller: https://brianhanifin.com/posts/diy-irrigation-controller-esphome-home-assistant/
