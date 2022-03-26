@@ -1,3 +1,5 @@
+* Arduino OTA: 
+* Arduino Secrets: https://www.andreagrandi.it/2020/12/16/how-to-safely-store-arduino-secrets/
 
 Some interesting ESPHome resources:
 * ESPHome stepper implementation: https://github.com/esphome/esphome/blob/dev/esphome/components/stepper/stepper.cpp
