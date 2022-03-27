@@ -4,7 +4,8 @@
 * Nice overall MQTT example: https://roelofjanelsinga.com/articles/mqtt-discovery-with-an-arduino/
 * MQTT Availability with HA example: https://community.home-assistant.io/t/mqtt-availability-topic/369513/6
 
-*ArduinoJSON: https://arduinojson.org/v6/doc/serialization/
+* ArduinoJSON: https://arduinojson.org/v6/doc/serialization/
+* Defining multiple character literals: https://forum.arduino.cc/t/right-way-to-concatenate-an-url-as-a-preprocessor-directive/672001
 
 Some interesting ESPHome resources:
 * ESPHome stepper implementation: https://github.com/esphome/esphome/blob/dev/esphome/components/stepper/stepper.cpp
