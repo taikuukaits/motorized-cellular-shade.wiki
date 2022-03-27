@@ -1,6 +1,9 @@
 * Arduino OTA: 
 * Arduino Secrets: https://www.andreagrandi.it/2020/12/16/how-to-safely-store-arduino-secrets/
 
+* Nice overall MQTT example: https://roelofjanelsinga.com/articles/mqtt-discovery-with-an-arduino/
+* MQTT Availability with HA example: https://community.home-assistant.io/t/mqtt-availability-topic/369513/6
+
 Some interesting ESPHome resources:
 * ESPHome stepper implementation: https://github.com/esphome/esphome/blob/dev/esphome/components/stepper/stepper.cpp
 * ESPHome Custom Cover: https://esphome.io/components/cover/custom.html
