@@ -35,9 +35,11 @@ Investigated solutions:
   * Could use an external EEPROM chip that saves automatically on power off but that would increase the cost and complexity
   * Could still be viable if you don't save to FLASH often, for instance only saving twice per day at 100k flashes would work for over 100 years 
   * Supposedly easy to capture shutdown with [2 capacitors and a resistor](https://www.youtube.com/watch?v=i2YsKacRZOs) but still adds complexity
+  * And then there is something like (EEPROMR_rotate)[https://github.com/xoseperez/eeprom_rotate/blob/master/examples/ota/ota.ino] which will rotate different EEPROM sectors keeping your writes even higher.
 * Remembering the position using MQTT
-  * You can retain messages using an MQTT flag but it's not clear if I can do it natively in ESPHome, still researching
-  * I know the command can be retained, that might be enough: https://github.com/esphome/esphome/pull/3078
+  * You can retain messages using an MQTT flag and both the MQTT integration and ESPHome support retain
+  * The MQTT integration supports retain for all command messages (position, tilt, state) and not individually. 
+  * This is typically considered a 'bad idea' if there is other control outside of MQTT, say a physical button on the device, because then the MQTT retained state will mismatch the device state.
 * Detecting the motor stalling as an end stop
   * The motor I chose has a very low power draw in (40mA normal, 500mA stall) so you need a high sensitivity low noise low current sensor. 
   * I tried the ACS712 5A but it did not work for this application
